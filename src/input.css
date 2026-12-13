@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Couleurs de la charte SoukLina, reprises de la maquette Figma (J4) */
+@theme {
+  --color-souk-50: #f0fdfa;
+  --color-souk-100: #ccfbf1;
+  --color-souk-700: #0f766e;
+  --color-souk-800: #115e59;
+  --color-orange-souk: #c2410c;
+}

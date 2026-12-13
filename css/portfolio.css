@@ -1,0 +1,163 @@
+/* Portfolio — projet de référence M01 (J1 structure, J2 Flexbox et variables, J3 Grid et responsive) */
+:root {
+  --encre: #1d2433;
+  --encre-douce: #4b5563;
+  --fond: #ffffff;
+  --fond-doux: #f1f5f9;
+  --principale: #0f766e;
+  --principale-fonce: #115e59;
+  --accent: #c2410c;
+  --rayon: 0.75rem;
+  --espace: 1rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--encre);
+  background-color: var(--fond);
+}
+
+.conteneur {
+  width: min(100% - 2rem, 64rem);
+  margin-inline: auto;
+}
+
+a {
+  color: var(--principale-fonce);
+}
+
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.entete {
+  background-color: var(--fond-doux);
+}
+
+.barre {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--espace);
+  padding-block: var(--espace);
+}
+
+.nom {
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-decoration: none;
+  color: var(--encre);
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.presentation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(var(--espace) * 1.5);
+  padding-block: calc(var(--espace) * 3);
+}
+
+.presentation h1 {
+  margin: 0;
+  font-size: clamp(2rem, 1.4rem + 3vw, 3rem);
+}
+
+.photo {
+  border-radius: 50%;
+}
+
+.accroche {
+  font-size: 1.125rem;
+  color: var(--encre-douce);
+}
+
+.bouton {
+  display: inline-block;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: var(--rayon);
+  background-color: var(--principale-fonce);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.competences {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: var(--espace);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.competences li {
+  padding: var(--espace);
+  border-radius: var(--rayon);
+  background-color: var(--fond-doux);
+}
+
+.competences h3 {
+  margin-top: 0;
+}
+
+.formulaire {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 32rem;
+}
+
+.formulaire input,
+.formulaire textarea {
+  padding: 0.6rem;
+  border: 1px solid #6b7280;
+  border-radius: 0.5rem;
+  font: inherit;
+}
+
+.formulaire button {
+  justify-self: start;
+  margin-top: 0.5rem;
+}
+
+.pied {
+  margin-top: calc(var(--espace) * 3);
+  padding-block: var(--espace);
+  background-color: var(--encre);
+  color: #e5e7eb;
+}
+
+.pied a {
+  color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .presentation {
+    flex-direction: row;
+    align-items: center;
+  }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfolio de Sami Trabelsi, développeur web en formation à l'ISET Ksar Hellal.">
+    <title>Sami Trabelsi – Développeur web en formation</title>
+    <link rel="stylesheet" href="css/portfolio.css">
+  </head>
+  <body>
+    <header class="entete">
+      <nav class="conteneur barre" aria-label="Navigation principale">
+        <a class="nom" href="index.html">Sami Trabelsi</a>
+        <ul class="menu">
+          <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="presentation conteneur" aria-labelledby="titre-principal">
+        <img class="photo" src="images/avatar.svg" alt="" width="160" height="160">
+        <div>
+          <h1 id="titre-principal">Sami Trabelsi</h1>
+          <p class="accroche">Ancien comptable, je deviens développeur web : je construis des sites clairs, accessibles et rapides.</p>
+          <a class="bouton" href="projets.html">Voir mes projets</a>
+        </div>
+      </section>
+      <section id="a-propos" class="conteneur" aria-labelledby="titre-a-propos">
+        <h2 id="titre-a-propos">À propos</h2>
+        <p>Diplômé en gestion, j'ai travaillé cinq ans dans un cabinet comptable à Sousse. Depuis 2026, je suis le programme « Développeur Web Full Stack » de l'ISET Ksar Hellal.</p>
+      </section>
+      <section id="competences" class="conteneur" aria-labelledby="titre-competences">
+        <h2 id="titre-competences">Compétences</h2>
+        <ul class="competences">
+          <li><h3>HTML sémantique</h3><p>Structure, formulaires, accessibilité.</p></li>
+          <li><h3>CSS moderne</h3><p>Flexbox, Grid, variables, responsive.</p></li>
+          <li><h3>Tailwind CSS</h3><p>Intégration de maquettes Figma.</p></li>
+          <li><h3>Git et GitHub</h3><p>Branches, Pull Requests, GitHub Pages.</p></li>
+        </ul>
+      </section>
+      <section id="contact" class="conteneur" aria-labelledby="titre-contact">
+        <h2 id="titre-contact">Me contacter</h2>
+        <form class="formulaire" action="#" method="post">
+          <label for="nom">Votre nom</label>
+          <input type="text" id="nom" name="nom" autocomplete="name" required>
+          <label for="email">Votre adresse électronique</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+          <label for="message">Votre message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <button class="bouton" type="submit">Envoyer</button>
+        </form>
+      </section>
+    </main>
+    <footer class="pied">
+      <p class="conteneur">© 2026 Sami Trabelsi · <a href="https://github.com/">GitHub</a></p>
+    </footer>
+  </body>
+</html>
